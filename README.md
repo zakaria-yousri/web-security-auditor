@@ -2,6 +2,10 @@
 
 Local assessment of imported HTTP response headers and cookies. It never contacts an external target.
 
+### Assessment overview
+
+The score card summarizes the imported response checks and the current review count.
+
 ![Assessment overview](docs/screenshots/01-dashboard.png)
 
 **Project-list connection:** closest to **HTTP Headers Scanner**, Foundations, section item **#2** and overall item **#2** in the current list. This consumes a response capture; it does not fetch a live target.
@@ -53,10 +57,26 @@ Captured from the running application at 1920 × 1080.
 
 ![Assessment overview](docs/screenshots/01-dashboard.png)
 
+### Cookie finding
+
+The preferences cookie is shown with the missing security attributes that need review.
+
 ![Cookie finding](docs/screenshots/02-cookie-finding.png)
+
+### Findings review
+
+This filter focuses the assessor on checks that did not pass.
 
 ![Findings review](docs/screenshots/03-findings-review.png)
 
+### Response import
+
+The app accepts a local response capture instead of fetching a live website.
+
 ![Response import](docs/screenshots/04-import-response.png)
+
+### Assessment history
+
+Saved local reviews can be reopened and exported for follow-up.
 
 ![Assessment history](docs/screenshots/05-assessment-history.png)
