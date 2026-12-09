@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+*.db
+
+# Local runtime and generated files
+.env
+*.log
+__pycache__/
+.venv/
+*.db
+
